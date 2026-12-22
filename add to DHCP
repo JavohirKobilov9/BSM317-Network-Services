@@ -1,8 +1,0 @@
-# DHCPServer.conf  (anahtar=deger, # yorum)
-server_ip=127.0.0.2
-port=6767
-pool_start=127.0.0.100
-pool_end=127.0.0.150
-lease_seconds=60
-subnet_mask=255.0.0.0
-gateway=127.0.0.1
