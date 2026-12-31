@@ -9,6 +9,6 @@
 | :--- | :--- | :--- | :--- |
 | 20670310046 | Javohir Kobilov | DHCP | `DynamicHost.cs`, `DHCPServer.cs`, `DHCPServer.conf` |
 | 21670310026 | Amir A. O. Murtaja | TELNET | `TELNETServer.cs`, `TELNETServer.conf` |
-| [Öğrenci No] | Dilara Arik | DNS | `DNSServer.cs`, `DNSServer.conf` |
+| [21010310012] | Dilara Arik | DNS | `DNSServer.cs`, `DNSServer.conf` |
 | 22670310022 | Kübra Sönmezay | HTTP | `HTTPServer.cs`, `HTTPServer.conf` |
-| [Öğrenci No] | Barkın Karabulut | Log (UDP) | `LoggerHost.cs`, `LogServer.cs`, `LoggerHost.conf`, `LogServer.conf` |
+| [22670310112 ] | Barkın Karabulut | Log (UDP) | `LoggerHost.cs`, `LogServer.cs`, `LoggerHost.conf`, `LogServer.conf` |
