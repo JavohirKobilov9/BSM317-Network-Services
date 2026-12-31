@@ -6,7 +6,7 @@ Bartın Üniversitesi Bilgisayar Mühendisliği 2026/2027 Güz Dönemi proje dep
 
 ## Grup Üyeleri ve Görev Dağılımı
 
-| Ad Soyad | Modül | Sorumlu Olduğu Dosyalar |
+|Ogrenci No| Ad Soyad | Modül | Sorumlu Olduğu Dosyalar |
 | --- | --- | --- |
 |20670310046|| Javohir Kobilov | DHCP | `DynamicHost.cs`, `DHCPServer.cs`, `DHCPServer.conf` |
 |21670310026|| Amir a o Murtaja | TELNET | `TELNETServer.cs`, `TELNETServer.conf` |
